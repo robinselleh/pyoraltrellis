@@ -24,19 +24,35 @@ void integer_power() {
     (void)power;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int ivory_cove();
-extern "C" void lucid_hollow();
-extern "C" void silver_marble();
-extern "C" void quiet_harbor();
-extern "C" void cobalt_grove();
+extern "C" void bright_boulder();
+extern "C" void clever_crescent();
 
 int main() {
     count_spaces();
     xor_checksum();
     integer_power();
-    lucid_hollow();
-    silver_marble();
-    quiet_harbor();
-    cobalt_grove();
+    least_multiple();
+    min_of_two();
+    bright_boulder();
+    clever_crescent();
     return ivory_cove();
 }
