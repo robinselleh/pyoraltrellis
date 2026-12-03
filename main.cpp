@@ -17,18 +17,6 @@ void xor_checksum() {
     (void)checksum;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void integer_power() {
     int base = 2, exp = 8;
     int power = 1;
@@ -37,19 +25,18 @@ void integer_power() {
 }
 
 extern "C" int ivory_cove();
-extern "C" void amber_maple();
-extern "C" void amber_meadow();
-extern "C" void misty_thicket();
-extern "C" void lunar_bridge();
+extern "C" void lucid_hollow();
+extern "C" void silver_marble();
+extern "C" void quiet_harbor();
+extern "C" void cobalt_grove();
 
 int main() {
     count_spaces();
     xor_checksum();
-    least_multiple();
     integer_power();
-    amber_maple();
-    amber_meadow();
-    misty_thicket();
-    lunar_bridge();
+    lucid_hollow();
+    silver_marble();
+    quiet_harbor();
+    cobalt_grove();
     return ivory_cove();
 }
